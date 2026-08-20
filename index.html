@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEF CON 34 &mdash; Ham Radio Village Presentations &mdash; Jon Marler (K4CHN)</title>
+<meta name="description" content="Slide decks from Jon Marler (K4CHN) at the DEF CON 34 Ham Radio Village: Amateur Radio Digital Modes 2026 Update, and Meshtastic mesh networking with LoRa and ESP32.">
+<style>
+  :root {
+    --bg: #0b0f14;
+    --panel: #131a23;
+    --panel-hi: #1b2530;
+    --line: #263243;
+    --text: #e6edf3;
+    --muted: #94a3b8;
+    --accent: #35d07f;
+    --accent-2: #4cc2ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 48px 20px 72px; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 28px; margin-bottom: 36px; }
+  .kicker {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 13px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 10px;
+  }
+  h1 { font-size: 34px; line-height: 1.2; margin: 0 0 12px; }
+  .sub { color: var(--muted); margin: 0; }
+  .sub a { color: var(--accent-2); text-decoration: none; }
+  .sub a:hover { text-decoration: underline; }
+  h2 {
+    font-size: 13px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 40px 0 16px;
+    font-weight: 600;
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 22px 24px;
+    margin-bottom: 18px;
+  }
+  .card h3 { margin: 0 0 8px; font-size: 21px; line-height: 1.3; }
+  .card p { margin: 0 0 18px; color: var(--muted); }
+  .meta {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 12px;
+    color: var(--muted);
+    margin: 0 0 14px;
+  }
+  .btns { display: flex; flex-wrap: wrap; gap: 10px; }
+  a.btn {
+    display: inline-block;
+    padding: 9px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid var(--line);
+    background: var(--panel-hi);
+    color: var(--text);
+  }
+  a.btn:hover { border-color: var(--accent); }
+  a.btn.primary { background: var(--accent); border-color: var(--accent); color: #06210f; }
+  a.btn.primary:hover { filter: brightness(1.08); }
+  ul.links { margin: 0; padding-left: 20px; color: var(--muted); }
+  ul.links li { margin-bottom: 6px; }
+  ul.links a { color: var(--accent-2); text-decoration: none; }
+  ul.links a:hover { text-decoration: underline; }
+  footer {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 14px;
+  }
+  footer a { color: var(--accent-2); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .note { font-size: 14px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="kicker">DEF CON 34 &middot; Ham Radio Village</p>
+    <h1>Amateur Radio Presentations</h1>
+    <p class="sub">Jon Marler &mdash; <strong>K4CHN</strong> &mdash; August 2026 &middot;
+      <a href="https://www.qrz.com/db/K4CHN">QRZ</a> &middot;
+      <a href="https://www.github.com/jmarler">GitHub</a></p>
+  </header>
+
+  <h2>Presentations</h2>
+
+  <div class="card">
+    <h3>Amateur Radio Digital Modes: 2026 Update</h3>
+    <p class="meta">32 slides &middot; Ham Radio Village (W321)</p>
+    <p>A tour of HF and VHF digital modes as they stand in 2026: FT8/FT4, JS8Call, WSPR and VarAC,
+      what changed when the FCC dropped the HF symbol-rate limit, LoRa APRS and new APRS hardware,
+      FreeDV with the RADE autoencoder, M17, and a beginner-friendly hardware shopping list.</p>
+    <div class="btns">
+      <a class="btn primary" href="amateur-radio-digital-modes/">View slides</a>
+      <a class="btn" href="amateur-radio-digital-modes/Amateur-Radio-Digital-Modes-2026.pdf">Download PDF</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Meshtastic: Mesh Networking Made Easy with LoRa &amp; ESP32</h3>
+    <p class="meta">24 slides &middot; Ham Radio Village (W321)</p>
+    <p>An introduction to mesh networking and LoRa, what Meshtastic is and what hardware you need,
+      a live setup walkthrough, real-world use cases from disaster response to off-grid comms,
+      an honest look at the channel-key threat model, and how Meshtastic compares to MeshCore.</p>
+    <div class="btns">
+      <a class="btn primary" href="meshtastic-mesh-networking/">View slides</a>
+      <a class="btn" href="meshtastic-mesh-networking/Meshtastic-Mesh-Networking-Made-Easy-2026.pdf">Download PDF</a>
+    </div>
+  </div>
+
+  <p class="note">Slides are exported straight from Keynote, so builds and animations are preserved.
+    Use the arrow keys or click to advance. The PDF is the print-friendly version.</p>
+
+  <h2>Links from the talks</h2>
+  <div class="card">
+    <ul class="links">
+      <li><a href="https://meshtastic.org">Meshtastic project</a></li>
+      <li><a href="https://aprs.wiki">APRS Wiki</a> &middot; <a href="https://aprs.fi">aprs.fi</a></li>
+      <li><a href="https://github.com/richonguzman/LoRa_APRS_Tracker">LoRa APRS Tracker firmware</a></li>
+      <li><a href="https://www.gx4mws.uk/2024/10/23/lora-aprs-on-433mhz">LoRa APRS on 433 MHz (GX4MWS)</a></li>
+      <li><a href="https://wsjt.sourceforge.io">WSJT-X</a> &middot; <a href="http://wsjt-x-improved.sourceforge.net">WSJT-X Improved</a></li>
+      <li><a href="https://js8call.com">JS8Call</a></li>
+      <li><a href="https://freedv.org">FreeDV</a> (Codec2 / RADE)</li>
+      <li><a href="https://m17project.org">M17 Project</a></li>
+      <li><a href="https://digirig.net">Digirig</a> &middot; <a href="https://qrp-labs.com">QRP Labs (QDX / QMX)</a> &middot; <a href="https://store.mobilinkd.com">Mobilinkd TNC</a></li>
+    </ul>
+  </div>
+
+  <footer>
+    <p>Contact: <a href="mailto:K4CHN@arrl.net">K4CHN@arrl.net</a> &middot;
+      <a href="https://www.qrz.com/db/K4CHN">qrz.com/db/K4CHN</a> &middot;
+      <a href="https://github.com/jmarler/DefCon34HRVPresentations">Source repository</a></p>
+    <p>Slide content &copy; 2026 Jon Marler (K4CHN). Repository licensed under the MIT License.</p>
+  </footer>
+
+</div>
+</body>
+</html>
